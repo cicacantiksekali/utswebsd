@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Identitas Sekolah - SD Negeri 1 Otting</title>
+    <meta name="description" content="Informasi lengkap mengenai profil, data pokok, dan kontak resmi SD Negeri 1 Otting.">
+    <meta name="keywords" content="SD Negeri 1 Otting, Identitas Sekolah, Profil Sekolah, NPSN, Visi Misi">
+
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <style>
+        /* =================================
+        /* WARNA HIJAU TUA/TEAL THEME VARIABLES */
+        /* ================================= */
+        :root {
+            --color-primary: #13665E; /* HIJAU TEAL UTAMA */
+            --color-hover: #16514D; /* HIJAU TUA GELAP */
+            --color-secondary: #E0FFFF;
+            --color-text-main: #333333;
+            --color-background-soft: #f8f9fa;
+        }
+
+        /* --- STYLING HEADER --- */
+        .header {
+            background-color: var(--color-hover);
+            padding: 15px 0;
+        }
+        .header .logo .sitename,
+        .header .navmenu ul a,
+        .header .header-social-links a {
+            color: #ffffff;
+        }
+        .header .navmenu ul a:hover,
+        .header .navmenu .active > a {
+            color: var(--color-primary) !important;
+        }
+        .header .dropdown ul a {
+            color: var(--color-text-main);
+        }
+        .header .dropdown ul a:hover {
+            color: var(--color-primary) !important;
+            background-color: var(--color-background-soft);
+        }
+
+        /* =================================
+        /* PERBAIKAN & ATURAN FOOTER */
+        /* ================================= */
+        .footer {
+            background-color: var(--color-hover);
+            color: #ffffff !important;
+        }
+        .footer .footer-brand .sitename {
+            color: #ffffff !important;
+        }
+        .footer h5 {
+            color: #ffffff !important;
+        }
+        .footer a {
+            color: #ffffff !important;
+            transition: 0.3s;
+        }
+        .footer .contact-info i {
+            color: #ffffff !important;
+        }
+        .footer .social-links a {
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+        .footer .social-links a:hover {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+        }
+        .footer-bottom {
+            background-color: var(--color-hover);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ffffff !important;
+        }
+        .footer-bottom p {
+            color: #ffffff !important;
+        }
+        .footer-bottom .credits a {
+            color: #ffffff !important;
+        }
+        .footer a:hover {
+            color: var(--color-primary) !important;
+        }
+
+        /* =================================
+        /* CSS KUSTOM PAGE TITLE & BREADCRUMBS */
+        /* ================================= */
+        .page-title .heading {
+            background-color: var(--color-primary);
+            color: #ffffff;
+        }
+        .page-title .heading-title {
+            color: #ffffff;
+        }
+        .page-title .heading p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        .breadcrumbs {
+            background-color: var(--color-background-soft);
+        }
+        .breadcrumbs li.current {
+            color: var(--color-primary);
+        }
+
+        /* =================================
+        /* CSS KUSTOM UNTUK CARD IDENTITAS SEKOLAH (Diperbaiki/Disempurnakan) */
+        /* ================================= */
+        .profile-container {
+            padding: 50px 0;
+        }
+        
+        /* Gaya Kartu Utama */
+        .profile-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+            overflow: hidden; 
+        }
+
+        /* Header Kartu (Bagian Atas Hijau) */
+        .card-header-custom {
+            background-color: var(--color-primary);
+            color: #ffffff;
+            padding: 25px 40px;
+            border-bottom: 5px solid var(--color-hover);
+        }
+
+        .card-header-custom h3 {
+            color: #ffffff;
+            font-weight: 700;
+            margin-bottom: 0;
+            font-size: 1.8rem;
+        }
+
+        .card-header-custom p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 0;
+            font-size: 0.9rem;
+        }
+
+        /* Judul Sub-Bagian (Informasi Dasar, Lokasi) */
+        .info-section-title {
+            color: var(--color-hover);
+            font-weight: 700;
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--color-primary);
+            display: block;
+        }
+
+        /* Grup Info (Kepala Sekolah, Telepon, dll.) */
+        .info-group {
+            margin-bottom: 20px;
+        }
+        .info-group .icon {
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            min-width: 30px;
+        }
+        .info-group strong {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #555;
+            margin-bottom: 0px;
+            text-transform: uppercase;
+        }
+        .info-group span, .info-group a {
+            display: block;
+            font-size: 1rem;
+            color: var(--color-text-main);
+        }
+        .info-group a {
+            color: var(--color-hover);
+        }
+        .info-group a:hover {
+            color: var(--color-primary);
+            text-decoration: underline;
+        }
+
+        /* Container Peta */
+        .map-embed-container {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: var(--color-background-soft);
+        }
+
+        /* Tombol Link Peta */
+        .btn-map {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            text-decoration: none;
+            display: inline-block;
+            padding: 5px 10px;
+            border: 1px solid var(--color-primary);
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+        .btn-map:hover {
+            background-color: var(--color-primary);
+            color: #ffffff;
+        }
+
+        /* Card Informasi Tambahan (Akreditasi, Siswa, Guru) */
+        .additional-info-card {
+            padding: 25px;
+            border: 1px solid var(--color-primary); /* Aksen garis utama */
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s;
+            background-color: var(--color-background-soft);
+            height: 100%;
+        }
+        .additional-info-card:hover {
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        .additional-info-card strong {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--color-hover);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+        .additional-info-card span {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--color-primary);
+            display: block;
+            line-height: 1;
+        }
+        .btn-check-akreditasi {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+            border-bottom: 1px dashed var(--color-primary);
+        }
+        .btn-check-akreditasi:hover {
+            color: var(--color-hover);
+            border-bottom: 1px solid var(--color-hover);
+        }
+        
+        /* Button styles (ensuring green color) */
+        .btn-primary {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            transition: 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: var(--color-hover);
+            border-color: var(--color-hover);
+        }
+        #scroll-top {
+            background-color: var(--color-primary);
+        }
+        .footer-cta .btn-primary {
+            background: var(--color-primary);
+            border-color: var(--color-primary);
+        }
+        .footer-cta .btn-primary:hover {
+            background: var(--color-hover);
+            border-color: var(--color-hover);
+        }
+    </style>
+
+</head>
+
+<body class="school-identity-page">
+
+    <header id="header" class="header d-flex align-items-center position-relative">
+        <div class="container position-relative d-flex align-items-center justify-content-between">
+
+            <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+                <h1 class="sitename">SD Negeri 1 Otting</h1>
+            </a>
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown"><a href="#" class="active"><span>Profil</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="identitas-sekolah.html" class="active">Identitas Sekolah</a></li>
+                            <li><a href="sejarah.html">Sejarah</a></li>
+                            <li><a href="akreditasi-sekolah.html">Akreditasi Sekolah</a></li>
+                            <li><a href="sarana-prasarana.html">Sarana Prasarana</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="berita.html">Berita</a></li>
+
+                    <li class="dropdown"><a href="#"><span>Direktori</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="peserta-didik.html">Peserta Didik</a></li>
+                            <li><a href="guru-tendik.html">Guru dan Tendik</a></li>
+                            <li><a href="pd-non-aktif.html">PD Non Aktif</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown"><a href="#"><span>Galeri</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="galeri-foto.html">Foto</a></li>
+                            <li><a href="galeri-video.html">Video</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="hubungi-kami.html">Hubungi Kami</a></li>
+
+                </ul>
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+
+            <div class="header-social-links">
+                <a href="#" class="twitter" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="main">
+
+        <div class="page-title">
+            <div class="heading">
+                <div class="container">
+                    <div class="row d-flex justify-content-center text-center">
+                        <div class="col-lg-8">
+                            <h1 class="heading-title">Identitas Sekolah</h1>
+                            <p class="mb-0">
+                                Informasi resmi mengenai profil, data pokok, dan kontak SD Negeri 1 Otting.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <nav class="breadcrumbs">
+                <div class="container">
+                    <ol>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="#">Profil</a></li>
+                        <li class="current">Identitas Sekolah</li>
+                    </ol>
+                </div>
+            </nav>
+        </div>
+        <section id="identitas" class="about section">
+            <div class="container profile-container" data-aos="fade-up" data-aos-delay="100">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="profile-card">
+
+                            <div class="card-header-custom d-flex align-items-center">
+                                <i class="bi bi-building me-3" style="font-size: 2rem;"></i>
+                                <div>
+                                    <h3>SD Negeri 1 Otting</h3>
+                                    <p>NPSN: 40305547</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 p-md-5">
+                                <div class="row">
+
+                                    <div class="col-md-6 border-end-md">
+                                        <h4 class="info-section-title">Informasi Dasar & Kontak</h4>
+                                        
+                                        <div class="info-group d-flex align-items-center">
+                                            <i class="bi bi-person-fill icon me-3"></i>
+                                            <div>
+                                                <strong>KEPALA SEKOLAH</strong>
+                                                <span>Muallimin</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-group d-flex align-items-center">
+                                            <i class="bi bi-people-fill icon me-3"></i>
+                                            <div>
+                                                <strong>OPERATOR</strong>
+                                                <span>Rosmawati</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-group d-flex align-items-center">
+                                            <i class="bi bi-telephone-fill icon me-3"></i>
+                                            <div>
+                                                <strong>TELEPON</strong>
+                                                <span>Tidak Tersedia</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-group d-flex align-items-center">
+                                            <i class="bi bi-envelope-fill icon me-3"></i>
+                                            <div>
+                                                <strong>EMAIL</strong>
+                                                <a href="mailto:sdnegeri1otting@gmail.com">sdnegeri1otting@gmail.com</a>
+                                            </div>
+                                        </div>
+                                        <div class="info-group d-flex align-items-center">
+                                            <i class="bi bi-file-earmark-check-fill icon me-3"></i>
+                                            <div>
+                                                <strong>SK PENDIRIAN</strong>
+                                                <span>- (Tanggal: 31 Desember 1965)</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-group d-flex align-items-center">
+                                            <i class="bi bi-calendar-check-fill icon me-3"></i>
+                                            <div>
+                                                <strong>SK OPERASIONAL</strong>
+                                                <span>- (Tanggal: 01 Januari 1910)</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h4 class="info-section-title">Lokasi Sekolah</h4>
+                                        <div class="info-group">
+                                            <div class="d-flex align-items-start mb-3">
+                                                <i class="bi bi-geo-alt-fill icon me-3 mt-1"></i>
+                                                <div>
+                                                    <strong>ALAMAT LENGKAP</strong>
+                                                    <span>Jl. Andi Cammi No.5, Dongi, Kec. Pitu Riawa, Kab. Sidenreng Rappang, Sulawesi Selatan</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="map-embed-container mt-3">
+                                                <iframe
+                                                    src="https://maps.google.com/maps?q=-3.8502072,119.9729921&z=15&output=embed"
+                                                    width="100%"
+                                                    height="250"
+                                                    style="border:0;"
+                                                    allowfullscreen=""
+                                                    loading="lazy">
+                                                </iframe>
+                                            </div>
+
+                                            <div class="d-flex justify-content-end mt-3">
+                                                <a href="https://maps.app.goo.gl/Yj135XfG38Pj46vGA" target="_blank" class="btn-map"><i class="bi bi-map me-2"></i> Buka di Google Maps</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+
+                                <hr class="my-5">
+
+                                <div class="row">
+                                    <div class="col-md-4 mb-4 mb-md-0">
+                                        <div class="additional-info-card">
+                                            <i class="bi bi-award-fill icon" style="font-size: 2rem; color: var(--color-primary); margin-bottom: 10px;"></i>
+                                            <strong>AKREDITASI TERAKHIR</strong>
+                                            <span>B</span>
+                                            <p class="small text-muted mb-3">(Tahun 2021)</p>
+                                            <a href="akreditasi-sekolah.html" class="btn-check-akreditasi mt-2">Lihat Detail Akreditasi</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4 mb-md-0">
+                                        <div class="additional-info-card">
+                                            <i class="bi bi-graph-up-arrow icon" style="font-size: 2rem; color: var(--color-primary); margin-bottom: 10px;"></i>
+                                            <strong>JUMLAH SISWA AKTIF</strong>
+                                            <span>180</span>
+                                            <p class="small text-muted mb-3">(Data per Semester Ganjil 2025/2026)</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="additional-info-card">
+                                            <i class="bi bi-person-badge-fill icon" style="font-size: 2rem; color: var(--color-primary); margin-bottom: 10px;"></i>
+                                            <strong>GURU DAN TENDIK</strong>
+                                            <span>15 Orang</span>
+                                            <p class="small text-muted mb-3">(Termasuk Kepala Sekolah)</p>
+                                            <a href="guru-tendik.html" class="btn-check-akreditasi mt-2">Lihat Direktori Guru</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </main>
+
+    <footer id="footer" class="footer position-relative light-background">
+        <div class="container py-4">
+            <div class="row align-items-center mb-4 pb-4" style="border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                <div class="col-lg-6 col-md-6">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo d-flex align-items-center">
+                            <img src="assets/img/logo-sd-otting.png" alt="Logo SD Negeri 1 Otting" class="me-2" style="height: 40px;">
+                            <span class="sitename" style="font-weight: bold;">SD Negeri 1 Otting</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 text-md-end mt-3 mt-md-0">
+                    <div class="social-links">
+                        <a href="#" class="twitter" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="youtube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row gy-4 pt-2">
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Profil Sekolah</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="identitas-sekolah.html">Identitas Sekolah</a></li>
+                        <li><a href="sejarah.html">Sejarah</a></li>
+                        <li><a href="guru-tendik.html">Direktori Guru</a></li>
+                        <li><a href="sarana-prasarana.html">Sarana Prasarana</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Informasi & Galeri</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="berita.html">Berita & Artikel</a></li>
+                        <li><a href="galeri-foto.html">Galeri Foto</a></li>
+                        <li><a href="galeri-video.html">Galeri Video</a></li>
+                        <li><a href="unduhan.html">Unduhan</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Kontak</h5>
+                    <ul class="list-unstyled contact-info">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> Sidrap, Sulawesi Selatan</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> sdnegeri1otting@gmail.com</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> (0421) 123456</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-cta">
+                        <h5>Langganan Newsletter</h5>
+                        <form action="#" method="post" class="newsletter-form mt-2">
+                            <div class="input-group">
+                                <input type="email" name="email" placeholder="Email Anda" class="form-control" required>
+                                <button type="submit" class="btn btn-primary">Go</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="footer-bottom-content d-flex justify-content-between align-items-center">
+                            <p class="mb-0">© 2025 SD Negeri 1 Otting.</p>
+                            <div class="footer-bottom-content">
+                                Nur Aziza S, Teknologi Informasi
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

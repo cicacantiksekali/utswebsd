@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Index - SD Negeri 1 Otting</title>
+    <meta name="description" content="Situs resmi SD Negeri 1 Otting, informasi sekolah, berita, dan galeri kegiatan.">
+    <meta name="keywords" content="SD Negeri 1 Otting, Sekolah Dasar, Sidrap, Sulawesi Selatan">
+
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <style>
+        /* =================================
+        /* WARNA HIJAU TUA/TEAL THEME VARIABLES */
+        /* ================================= */
+        :root {
+            --color-primary: #13665E;
+            /* HIJAU TEAL UTAMA (Aksen) */
+            --color-hover: #16514D;
+            /* HIJAU TUA GELAP (Latar Header & Footer) */
+            --color-secondary: #E0FFFF;
+            /* CYAN MUDA */
+            --color-text-main: #333333;
+            /* Abu Tua untuk Teks Utama */
+            --color-background-soft: #f8f9fa;
+            /* Abu-abu sangat muda */
+        }
+
+        /* --- PERUBAHAN HEADER --- */
+        .header {
+            background-color: var(--color-hover);
+            padding: 15px 0;
+        }
+
+        .header .logo .sitename,
+        .header .navmenu ul a,
+        .header .header-social-links a {
+            color: #ffffff;
+            /* Teks di header menjadi putih */
+        }
+
+        .header .navmenu ul a:hover,
+        .header .navmenu .active>a {
+            color: var(--color-primary) !important;
+            /* Warna teal untuk hover/aktif */
+        }
+
+        .header .dropdown ul a {
+            color: var(--color-text-main);
+        }
+
+        .header .dropdown ul a:hover {
+            color: var(--color-primary) !important;
+            background-color: var(--color-background-soft);
+        }
+
+        /* =================================
+        /* PERBAIKAN & ATURAN FOOTER */
+        /* ================================= */
+        .footer {
+            background-color: var(--color-hover);
+            color: #ffffff !important;
+        }
+
+        /* Memastikan semua elemen utama di footer berwarna putih */
+        .footer .footer-brand .sitename,
+        .footer h5,
+        .footer a,
+        .footer .contact-info i,
+        .footer-bottom,
+        .footer-bottom p,
+        .footer-bottom .credits a {
+            color: #ffffff !important;
+        }
+
+        .footer .social-links a {
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .footer .social-links a:hover {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+        }
+
+        /* Efek hover untuk semua tautan di footer */
+        .footer a:hover {
+            color: var(--color-primary) !important;
+        }
+
+        /* --- FOOTER BOTTOM PERBAIKAN --- */
+        .footer-bottom {
+            background-color: var(--color-hover);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Memastikan konten di footer bottom terbagi 2 kolom dan padding */
+        .footer-bottom .row > div {
+            padding-top: 15px;
+            padding-bottom: 15px;
+        }
+
+        /* Atur alignment untuk desktop */
+        @media (min-width: 768px) {
+            .footer-bottom .col-md-6:first-child {
+                text-align: left;
+            }
+            .footer-bottom .col-md-6:last-child {
+                text-align: right;
+            }
+        }
+
+        /* Warna Teks Kredit di Footer Bottom */
+        .footer-bottom .credits-text {
+            color: #ffffff;
+            font-size: 0.9rem;
+        }
+
+        /* Warna Link Kredit */
+        .footer-bottom .credits-link {
+            color: #ffffff !important;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .footer-bottom .credits-link:hover {
+            color: var(--color-primary) !important;
+        }
+
+        /* Warna Ikon Hati Merah */
+        .footer-bottom .credits-text i.bi-heart-fill {
+            color: red !important;
+        }
+
+
+        /* =================================
+        /* TAMBAHAN UNTUK HOMEPAGE (INDEX.HTML) - FIX WARNA UTAMA */
+        /* ================================= */
+
+        /* --- BLOG HERO SLIDER --- */
+        .blog-hero-content .btn-custom-white {
+            background-color: var(--color-primary);
+            /* Latar belakang tombol Aksi utama */
+            border-color: var(--color-primary);
+        }
+
+        .blog-hero-content .btn-custom-white:hover {
+            background-color: var(--color-hover);
+            border-color: var(--color-hover);
+        }
+
+        .blog-hero-content .btn-custom-white-outline {
+            border-color: #ffffff;
+            /* Border putih saat normal */
+            color: #ffffff;
+        }
+
+        .blog-hero-content .btn-custom-white-outline:hover {
+            background-color: var(--color-primary);
+            /* Latar belakang teal saat hover */
+            border-color: var(--color-primary);
+            color: #ffffff;
+        }
+
+
+        /* --- FEATURED POSTS (BERITA) --- */
+        /* Latar Belakang Category Badge (Kotak di Pojok Gambar Berita) */
+        .blog-card .category-badge {
+            background-color: var(--color-primary);
+        }
+
+        /* Judul Bagian Berita (BERITA DAN PENGUMUMAN) */
+        .featured-posts .description-title {
+            color: var(--color-primary);
+        }
+
+        /* --- SAMBUTAN KEPALA SEKOLAH --- */
+        .sambutan-title {
+            color: var(--color-hover);
+            /* Menggunakan warna gelap untuk kontras */
+        }
+
+        .sambutan-box {
+            border: 1px solid var(--color-background-soft);
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- UTILITY LAIN YANG MENGGUNAKAN WARNA TEMA --- */
+        #scroll-top {
+            background-color: var(--color-primary);
+        }
+
+        .footer-cta .btn-primary {
+            background: var(--color-primary);
+            border-color: var(--color-primary);
+            color: #ffffff;
+        }
+
+        .footer-cta .btn-primary:hover {
+            background: var(--color-hover);
+            border-color: var(--color-hover);
+        }
+    </style>
+
+
+</head>
+
+<body class="index-page">
+
+    <header id="header" class="header d-flex align-items-center position-relative">
+        <div class="container position-relative d-flex align-items-center justify-content-between">
+
+            <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+                <h1 class="sitename">SD Negeri 1 Otting</h1>
+            </a>
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+
+                    <li class="dropdown"><a href="#"><span>Profil</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="identitas-sekolah.html">Identitas Sekolah</a></li>
+                            <li><a href="sejarah.html">Sejarah</a></li>
+                            <li><a href="akreditasi-sekolah.html">Akreditasi Sekolah</a></li>
+                            <li><a href="sarana-prasarana.html">Sarana Prasarana</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="berita.html">Berita</a></li>
+
+                    <li class="dropdown"><a href="#"><span>Direktori</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="peserta-didik.html">Peserta Didik</a></li>
+                            <li><a href="guru-tendik.html">Guru dan Tendik</a></li>
+                            <li><a href="pd-non-aktif.html">PD Non Aktif</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown"><a href="#"><span>Galeri</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="galeri-foto.html">Foto</a></li>
+                            <li><a href="galeri-video.html">Video</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="hubungi-kami.html">Hubungi Kami</a></li>
+
+                </ul>
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+
+            <div class="header-social-links">
+                <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="youtube"><i class="bi bi-youtube"></i></a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="main">
+
+        <section id="blog-hero" class="blog-hero section">
+
+            <div class="container-fluid p-0" data-aos="fade">
+
+                <div class="blog-hero-slider swiper init-swiper">
+                    <script type="application/json" class="swiper-config">
+                        {
+                            "loop": true,
+                            "speed": 1000,
+                            "effect": "fade",
+                            "autoplay": {
+                                "delay": 5000
+                            },
+                            "slidesPerView": 1,
+                            "navigation": {
+                                "nextEl": ".swiper-button-next",
+                                "prevEl": ".swiper-button-prev"
+                            }
+                        }
+                    </script>
+
+                    <div class="swiper-wrapper">
+
+                        <div class="swiper-slide">
+                            <div class="blog-hero-item hero-welcome">
+                                <img src="assets/img/blog/hero 1.jpg" alt="Selamat Datang di SD Negeri 1 Otting" class="img-fluid">
+                                <div class="blog-hero-content text-center">
+                                    <span class="category">Selamat Datang di</span>
+                                    <h1>SD Negeri 1 Otting</h1>
+                                    <p class="tagline">Beriman, Kreatif, Berprestasi, Berkarakter, dan Berbudaya</p>
+
+                                    <div class="welcome-actions mt-4">
+                                        <a href="visi-misi.html" class="read-more btn-custom-white me-3">Visi & Misi <i class="bi bi-arrow-right"></i></a>
+                                        <a href="penerimaan-siswa-baru.html" class="read-more btn-custom-white-outline">Penerimaan Siswa Baru <i class="bi bi-person-plus-fill"></i></a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="blog-hero-item">
+                                <img src="assets/img/blog/hero 2.jpg" alt="Siswa mengerjakan ujian" class="img-fluid">
+                                <div class="blog-hero-content">
+                                    <span class="category">Prestasi Akademik</span>
+                                    <h1>Fokus dan Disiplin: Kunci Sukses Ujian Akhir Semester</h1>
+                                    <div class="meta">
+                                        <span class="author">BY <a href="#">Guru Kelas VI</a></span>
+                                        <span class="date">20 Nov, 2025</span>
+                                        <span class="read-time">3 Minute Read</span>
+                                        <span class="views">1.5k views</span>
+                                    </div>
+                                    <a href="blog-details.html" class="read-more">Baca Tipsnya <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="blog-hero-item">
+                                <img src="assets/img/blog/hero 3.jpg" alt="Siswa SD berseragam berfoto bersama" class="img-fluid">
+                                <div class="blog-hero-content">
+                                    <span class="category">Kegiatan Sekolah</span>
+                                    <h1>Membangun Semangat Persahabatan di Lapangan Sekolah</h1>
+                                    <div class="meta">
+                                        <span class="author">BY <a href="#">Kesiswaan</a></span>
+                                        <span class="date">15 Nov, 2025</span>
+                                        <span class="read-time">2 Minute Read</span>
+                                        <span class="views">1.8k views</span>
+                                    </div>
+                                    <a href="blog-details.html" class="read-more">Lihat Aktivitas <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="blog-hero-item">
+                                <img src="assets/img/blog/hero 4.jpg" alt="Guru dan siswa di kelas" class="img-fluid">
+                                <div class="blog-hero-content">
+                                    <span class="category">Metode Belajar</span>
+                                    <h1>Penerapan Metode Interaktif: Kelas Lebih Hidup dan Menyenangkan</h1>
+                                    <div class="meta">
+                                        <span class="author">BY <a href="#">Wali Kelas</a></span>
+                                        <span class="date">10 Nov, 2025</span>
+                                        <span class="read-time">4 Minute Read</span>
+                                        <span class="views">1.3k views</p>
+                                    </div>
+                                    <a href="blog-details.html" class="read-more">Pelajari Lebih Lanjut <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="blog-hero-item">
+                                <img src="assets/img/blog/hero 5.jpg" alt="Kelompok siswa belajar bersama" class="img-fluid">
+                                <div class="blog-hero-content">
+                                    <span class="category">Edukasi</span>
+                                    <h1>Manfaat Belajar Kelompok untuk Meningkatkan Pemahaman Siswa</h1>
+                                    <div class="meta">
+                                        <span class="author">BY <a href="#">Guru Bimbingan</a></span>
+                                        <span class="date">5 Nov, 2025</span>
+                                        <span class="read-time">3 Minute Read</span>
+                                        <span class="views">1.6k views</span>
+                                    </div>
+                                    <a href="blog-details.html" class="read-more">Baca Selengkapnya <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+
+                </div>
+
+            </div>
+            <section class="section-stats-sambutan mt-5">
+                <div class="container">
+
+
+                    <h2 class="text-center mb-4 sambutan-title mt-5">Sambutan Kepala Sekolah</h2>
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="sambutan-box p-4">
+                                <div class="text-center mb-3">
+                                    <img src="assets/img/kepala_sekolah.jpg" alt="Foto Kepala Sekolah" class="img-fluid rounded-circle kepala-sekolah-img">
+                                </div>
+
+                                <div class="sambutan-text">
+                                    <p class="quote-text">Assalamu'alaikum Wr. Wb.</p>
+                                    <p class="quote-text">Selamat datang di laman resmi SD Negeri 1 Otting. Sekolah kami pertama kali didirikan pada **tahun 1965** dan hingga kini terus berkomitmen mencetak generasi unggul. Saat ini, kami menerapkan **Kurikulum 2013** sebagai panduan belajar untuk memastikan kualitas pendidikan yang relevan.</p>
+                                    <p class="quote-text">SD Negeri 1 Otting dipimpin oleh Bapak/Ibu **Muallimin** sebagai Kepala Sekolah, didukung oleh operator yang berdedikasi, Ibu **Rosmawati**. Melalui website ini, kami berharap dapat menjalin komunikasi yang lebih erat dengan seluruh pihak, mulai dari siswa, orang tua, hingga masyarakat luas.</p>
+                                    <p class="quote-text">Wassalamu'alaikum Wr. Wb.</p>
+                                </div>
+
+                                <div class="kepala-sekolah-details mt-4">
+                                    <p><strong>Muallimin</strong></p>
+                                    <p class="small text-muted">Kepala SD Negeri 1 Otting</p>
+                                    <p class="small text-muted">Didampingi oleh Rosmawati (Operator)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </section>
+        <section id="featured-posts" class="featured-posts section">
+
+            <div class="container section-title" data-aos="fade-up">
+                
+                <h2>BERITA DAN PENGUMUMAN</h2>
+                <p>Lihat berbagai kegiatan, prestasi, dan informasi penting terbaru dari lingkungan sekolah kami</p>
+            </div>
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="blog-posts-slider swiper init-swiper">
+                    <script type="application/json" class="swiper-config">
+                        {
+                            "loop": true,
+                            "speed": 600,
+                            "autoplay": {
+                                "delay": 4500
+                            },
+                            "slidesPerView": 1,
+                            "spaceBetween": 40,
+                            "centeredSlides": true,
+                            "breakpoints": {
+                                "768": {
+                                    "slidesPerView": 1.5,
+                                    "spaceBetween": 30
+                                },
+                                "1200": {
+                                    "slidesPerView": 2.2,
+                                    "spaceBetween": 40
+                                }
+                            },
+                            "pagination": {
+                                "el": ".swiper-pagination",
+                                "clickable": true
+                            }
+                        }
+                    </script>
+
+                    <div class="swiper-wrapper">
+
+                        <div class="swiper-slide">
+                            <article class="blog-card">
+                                <div class="blog-image">
+                                    <img src="assets/img/blog/berita1.jpg" alt="Lomba Gerak Jalan" loading="lazy">
+                                    <div class="category-badge">Kegiatan Sekolah</div>
+                                </div>
+                                <div class="blog-content">
+                                    <div class="author-info">
+                                        <img src="assets/img/person/person-m-12.webp" alt="Author" class="author-avatar">
+                                        <div class="author-details">
+                                            <span class="author-name">Kesiswaan SD Otting</span>
+                                            <span class="publish-date">17 Agustus 2022</span>
+                                        </div>
+                                    </div>
+                                    <h3><a href="#">Semangat 45! Lomba Gerak Jalan Tingkat SD Kecamatan Pitu Rawa</a></h3>
+                                    <p>Variasi dan parade anak-anak SD Negeri 1 Otting dalam rangka memeriahkan HUT RI ke-77 menunjukkan kekompakan dan kedisiplinan yang tinggi.</p>
+                                    <div class="blog-footer">
+                                        <div class="reading-time">
+                                            <i class="bi bi-clock"></i>
+                                            <span>Lihat Video</span>
+                                        </div>
+                                        <a href="#" class="btn-read-more">
+                                            <span>Lihat Dokumentasi</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="blog-card">
+                                <div class="blog-image">
+                                    <img src="assets/img/blog/berita3.jpg" alt="Karnaval HUT RI" loading="lazy">
+                                    <div class="category-badge">Acara Tahunan</div>
+                                </div>
+                                <div class="blog-content">
+                                    <div class="author-info">
+                                        <img src="assets/img/person/person-f-8.webp" alt="Author" class="author-avatar">
+                                        <div class="author-details">
+                                            <span class="author-name">Panitia HUT RI</span>
+                                            <span class="publish-date">Agustus 2022</span>
+                                        </div>
+                                    </div>
+                                    <h3><a href="#">Kreatifitas Siswa dalam Karnaval HUT RI ke-77 Kecamatan Pitu Riawa</a></h3>
+                                    <p>Kostum unik dan semarak mewarnai karnaval kecamatan. Siswa SD N 1 Otting tampil memukau membawa tema budaya dan lingkungan.</p>
+                                    <div class="blog-footer">
+                                        <div class="reading-time">
+                                            <i class="bi bi-clock"></i>
+                                            <span>Foto Kegiatan</span>
+                                        </div>
+                                        <a href="#" class="btn-read-more">
+                                            <span>Lihat Foto</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="blog-card">
+                                <div class="blog-image">
+                                    <img src="assets/img/blog/berita2.jpg" alt="Profil Desa Otting" loading="lazy">
+                                    <div class="category-badge">Profil Daerah</div>
+                                </div>
+                                <div class="blog-content">
+                                    <div class="author-info">
+                                        <img src="assets/img/person/person-f-3.webp" alt="Author" class="author-avatar">
+                                        <div class="author-details">
+                                            <span class="author-name">Humas Sekolah</span>
+                                            <span class="publish-date">15 Oktober 2025</span>
+                                        </div>
+                                    </div>
+                                    <h3><a href="#">Mengenal Lebih Dekat Profil Desa Otting, Lokasi Sekolah Kita</a></h3>
+                                    <p>Desa Otting, Kecamatan Pitu Riawa, Kabupaten Sidrap Sulawesi Selatan memiliki potensi alam dan sosial yang luar biasa. Mari kita kenali lingkungan kita!</p>
+                                    <div class="blog-footer">
+                                        <div class="reading-time">
+                                            <i class="bi bi-clock"></i>
+                                            <span>8 min video</span>
+                                        </div>
+                                        <a href="#" class="btn-read-more">
+                                            <span>Tonton Video</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="blog-card">
+                                <div class="blog-image">
+                                    <img src="assets/img/blog/hero 4.jpg" alt="Kegiatan Belajar di Kelas" loading="lazy">
+                                    <div class="category-badge">Edukasi</div>
+                                </div>
+                                <div class="blog-content">
+                                    <div class="author-info">
+                                        <img src="assets/img/person/person-m-7.webp" alt="Author" class="author-avatar">
+                                        <div class="author-details">
+                                            <span class="author-name">Guru Kelas V</span>
+                                            <span class="publish-date">05 November 2025</span>
+                                        </div>
+                                    </div>
+                                    <h3><a href="#">Metode Belajar Interaktif: Siswa Antusias Mengangkat Tangan</a></h3>
+                                    <p>Suasana belajar mengajar di kelas yang aktif dan interaktif. Guru mendorong siswa untuk berani berpendapat dan menjawab pertanyaan.</p>
+                                    <div class="blog-footer">
+                                        <div class="reading-time">
+                                            <i class="bi bi-clock"></i>
+                                            <span>3 min baca</span>
+                                        </div>
+                                        <a href="#" class="btn-read-more">
+                                            <span>Baca Tips</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="blog-card">
+                                <div class="blog-image">
+                                    <img src="assets/img/blog/hero 3.jpg" alt="Kebersamaan Siswa" loading="lazy">
+                                    <div class="category-badge">Persahabatan</div>
+                                </div>
+                                <div class="blog-content">
+                                    <div class="author-info">
+                                        <img src="assets/img/person/person-f-11.webp" alt="Author" class="author-avatar">
+                                        <div class="author-details">
+                                            <span class="author-name">Tim Redaksi</span>
+                                            <span class="publish-date">21 November 2025</span>
+                                        </div>
+                                    </div>
+                                    <h3><a href="#">Senyum Ceria di Sekolah: Menumbuhkan Rasa Kebersamaan</a></h3>
+                                    <p>Momen keakraban antar siswa di SD Negeri 1 Otting. Persahabatan adalah kunci untuk menciptakan lingkungan belajar yang suportif.</p>
+                                    <div class="blog-footer">
+                                        <div class="reading-time">
+                                            <i class="bi bi-clock"></i>
+                                            <span>2 min baca</span>
+                                        </div>
+                                        <a href="#" class="btn-read-more">
+                                            <span>Lihat Galeri</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                    </div>
+
+                    <div class="swiper-pagination"></div>
+                </div>
+
+            </div>
+
+        </section>
+        <section id="category-section" class="category-section section">
+            </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative light-background">
+        <div class="container py-4">
+            <div class="row align-items-center mb-4 pb-4" style="border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                <div class="col-lg-6 col-md-6">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo d-flex align-items-center">
+                            <img src="assets/img/logo-sd-otting.png" alt="Logo SD Negeri 1 Otting" class="me-2" style="height: 40px;">
+                            <span class="sitename" style="font-weight: bold;">SD Negeri 1 Otting</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 text-md-end mt-3 mt-md-0">
+                    <div class="social-links">
+                        <a href="#" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="youtube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row gy-4 pt-2">
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Profil Sekolah</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="identitas-sekolah.html">Identitas Sekolah</a></li>
+                        <li><a href="sejarah.html">Sejarah</a></li>
+                        <li><a href="guru-tendik.html">Direktori Guru</a></li>
+                        <li><a href="sarana-prasarana.html">Sarana Prasarana</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Informasi & Galeri</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="berita.html">Berita & Artikel</a></li>
+                        <li><a href="galeri-foto.html">Galeri Foto</a></li>
+                        <li><a href="galeri-video.html">Galeri Video</a></li>
+                        <li><a href="unduhan.html">Unduhan</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Kontak</h5>
+                    <ul class="list-unstyled contact-info">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> Sidrap, Sulawesi Selatan</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> sdnegeri1otting@gmail.com</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> (0421) 123456</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-cta">
+                        <h5>Langganan Newsletter</h5>
+                        <form action="#" method="post" class="newsletter-form mt-2">
+                            <div class="input-group">
+                                <input type="email" name="email" placeholder="Email Anda" class="form-control" required>
+                                <button type="submit" class="btn btn-primary">Go</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="mb-0">© 2025 SD Negeri 1 Otting.</p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-bottom-content">
+                                Nur Aziza S, Teknologi Informasi
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

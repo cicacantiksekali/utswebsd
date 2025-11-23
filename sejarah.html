@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Sejarah - SD Negeri 1 Otting</title>
+    <meta name="description" content="Kisah perjalanan sejarah panjang SD Negeri 1 Otting sejak awal berdirinya pada tahun 1965 hingga saat ini.">
+    <meta name="keywords" content="SD Negeri 1 Otting, Sejarah Sekolah, Didirikan 1965, Pitu Riawa, Sidrap">
+
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <style>
+        /* =================================
+        /* WARNA HIJAU TUA/TEAL THEME VARIABLES (Diambil dari akreditasi-sekolah.html) */
+        /* ================================= */
+        :root {
+            --color-primary: #13665E; /* HIJAU TEAL UTAMA */
+            --color-hover: #16514D; /* HIJAU TUA GELAP (untuk hover dan latar footer/header) */
+            --color-secondary: #E0FFFF; /* CYAN MUDA */
+            --color-text-main: #333333;
+            --color-background-soft: #f8f9fa;
+        }
+
+        /* --- PERUBAHAN HEADER (Diambil dari akreditasi-sekolah.html) --- */
+        .header {
+            background-color: var(--color-hover); /* Latar belakang gelap */
+            padding: 15px 0;
+        }
+        .header .logo .sitename, 
+        .header .navmenu ul a,
+        .header .header-social-links a {
+            color: #ffffff; /* Semua teks di header menjadi putih */
+        }
+        .header .navmenu ul a:hover, 
+        .header .navmenu .active > a {
+            color: var(--color-primary) !important; /* Warna teal untuk hover/aktif */
+        }
+        .header .dropdown ul a {
+            color: var(--color-text-main);
+        }
+        .header .dropdown ul a:hover {
+            color: var(--color-primary) !important;
+            background-color: var(--color-background-soft);
+        }
+        
+        /* --- PERUBAHAN FOOTER (Diambil dari akreditasi-sekolah.html) --- */
+        .footer {
+            background-color: var(--color-hover);
+            color: #ffffff !important; 
+        }
+
+        .footer .footer-brand .sitename {
+            color: #ffffff !important;
+        }
+
+        .footer h5 {
+            color: #ffffff !important; 
+        }
+
+        .footer a {
+            color: #ffffff !important; 
+            transition: 0.3s;
+        }
+
+        .footer .contact-info i {
+            color: #ffffff !important;
+        }
+        
+        .footer .social-links a {
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+        .footer .social-links a:hover {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+        }
+        
+        .footer-bottom {
+            background-color: var(--color-hover);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ffffff !important;
+        }
+        .footer-bottom p {
+            color: #ffffff !important;
+        }
+        .footer-bottom .credits a {
+             color: #ffffff !important;
+        }
+
+        .footer a:hover {
+            color: var(--color-primary) !important; 
+        }
+
+        /* Footer CTA Button */
+        .footer-cta .btn-primary {
+            background: var(--color-primary);
+            border-color: var(--color-primary);
+            transition: 0.3s;
+            color: #ffffff;
+        }
+        .footer-cta .btn-primary:hover {
+            background: var(--color-hover);
+            border-color: var(--color-hover);
+        }
+
+        /* --- PENYESUAIAN HALAMAN SEJARAH --- */
+        .page-title .heading {
+            /* MENGGUNAKAN WARNA PRIMARY DARI AKREDITASI */
+            background-color: var(--color-primary);
+            color: #ffffff;
+        }
+        .page-title .heading-title {
+            color: #ffffff;
+        }
+        .page-title .heading p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        .breadcrumbs {
+            background-color: var(--color-background-soft);
+        }
+        .breadcrumbs li.current {
+            color: var(--color-primary);
+        }
+        
+        #scroll-top {
+            background-color: var(--color-primary);
+        }
+
+        /* HISTORY SECTION STYLES (Dipertahankan dari Sejarah, menyesuaikan warna) */
+        .history-section {
+            padding: 60px 0;
+        }
+
+        .history-content h4 {
+            color: var(--color-hover); /* Menggunakan color-hover untuk judul bagian */
+            font-weight: 700;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--color-primary);
+            padding-bottom: 10px;
+        }
+
+        /* Styling Garis Waktu (Timeline) Sederhana */
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+            list-style: none;
+        }
+
+        .timeline:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #e9ecef;
+            left: 20px;
+            margin-left: -2px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+            padding-left: 60px;
+        }
+
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            top: 5px;
+            left: 20px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--color-primary);
+            z-index: 1;
+        }
+
+        /* Timeline untuk layar besar */
+        @media (min-width: 768px) {
+            .timeline:before {
+                left: 50%;
+            }
+            .timeline-item {
+                width: 50%;
+                margin-bottom: 50px;
+            }
+            .timeline-item:nth-child(odd) {
+                padding-left: 0;
+                padding-right: 60px;
+                text-align: right;
+            }
+            .timeline-item:nth-child(even) {
+                left: 50%;
+            }
+            .timeline-item:nth-child(odd):before {
+                left: auto;
+                right: -8px;
+            }
+            .timeline-item:nth-child(even):before {
+                left: -8px;
+            }
+        }
+        
+        /* Main Button Primary Color (untuk tombol Newsletter) */
+        .btn-primary {
+            background-color: var(--color-primary) !important;
+            border-color: var(--color-primary) !important;
+            color: #ffffff !important;
+        }
+        .btn-primary:hover, .btn-primary:focus {
+            background-color: var(--color-hover) !important;
+            border-color: var(--color-hover) !important;
+        }
+    </style>
+
+</head>
+
+<body class="about-page">
+
+    <header id="header" class="header d-flex align-items-center position-relative">
+        <div class="container position-relative d-flex align-items-center justify-content-between">
+
+            <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+                <h1 class="sitename">SD Negeri 1 Otting</h1>
+            </a>
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown"><a href="#" class="active"><span>Profil</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="identitas-sekolah.html">Identitas Sekolah</a></li>
+                            <li><a href="sejarah.html" class="active">Sejarah</a></li>
+                            <li><a href="akreditasi-sekolah.html">Akreditasi Sekolah</a></li>
+                            <li><a href="sarana-prasarana.html">Sarana Prasarana</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="berita.html">Berita</a></li>
+
+                    <li class="dropdown"><a href="#"><span>Direktori</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="peserta-didik.html">Peserta Didik</a></li>
+                            <li><a href="guru-tendik.html">Guru dan Tendik</a></li>
+                            <li><a href="pd-non-aktif.html">PD Non Aktif</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown"><a href="#"><span>Galeri</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="galeri-foto.html">Foto</a></li>
+                            <li><a href="galeri-video.html">Video</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="hubungi-kami.html">Hubungi Kami</a></li>
+
+                </ul>
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+
+            <div class="header-social-links">
+                <a href="#" class="twitter" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+        </div>
+    </header>
+    <main class="main">
+
+        <div class="page-title">
+            <div class="heading">
+                <div class="container">
+                    <div class="row d-flex justify-content-center text-center">
+                        <div class="col-lg-8">
+                            <h1 class="heading-title">Perjalanan Sejarah SD Negeri 1 Otting</h1>
+                            <p class="mb-0">
+                                Mengenang setiap langkah dan tonggak penting yang telah dilalui sekolah kami sejak berdiri.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <nav class="breadcrumbs">
+                <div class="container">
+                    <ol>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="#">Profil</a></li>
+                        <li class="current">Sejarah</li>
+                    </ol>
+                </div>
+            </nav>
+        </div>
+
+        <section id="sejarah" class="history-section">
+            <div class="container" data-aos="fade-up">
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="history-content">
+                            <p class="lead text-center mb-5">
+                                SD Negeri 1 Otting merupakan sekolah dasar negeri yang terletak di Jl. Andi Cammi No.5, Desa Dongi, Kecamatan Pitu Riawa, Kabupaten Sidrap, Provinsi Sulawesi Selatan. Sekolah ini berdiri sejak tahun 1965 dan telah menjadi pusat pendidikan penting di wilayah Otting.
+                            </p>
+
+                            <h4><i class="bi bi-award-fill me-2"></i> Legalitas dan Akreditasi Sekolah</h4>
+                            <p>
+                                Komitmen SD Negeri 1 Otting terhadap standar pendidikan nasional dibuktikan dengan perolehan Akreditasi B. Status ini resmi berdasarkan **SK No. 106/SK/BAP-SM/X/2015** yang diterbitkan oleh BAN-S/M (Badan Akreditasi Nasional Sekolah/Madrasah) pada tanggal 31 Oktober 2015. Sekolah ini tercatat dalam data resmi dengan NPSN 40305547.
+                            </p>
+                            <p>
+                                Data resmi Dapodik mencatat tanggal berdiri sekolah pada 1 Januari 1970. Saat ini, SD Negeri 1 Otting dipimpin oleh Kepala Sekolah Bapak Muallimin.
+                            </p>
+
+                            <h4><i class="bi bi-building-fill me-2"></i> Fasilitas dan Lingkungan Belajar</h4>
+                            <p>
+                                Sekolah ini berdiri di atas lahan seluas 3.000 m² dan didukung oleh 16 ruang kelas, 1 perpustakaan, serta 5 sanitasi (toilet guru dan siswa). Untuk mendukung kegiatan belajar mengajar yang lancar, sekolah memiliki sumber listrik dari PLN dan akses internet yang memadai.
+                            </p>
+                            <p>
+                                SD Negeri 1 Otting menerapkan Kurikulum SD 2013 dan mengutamakan pendidikan pagi dengan jam belajar selama 6 hari dalam seminggu. Sekolah berkomitmen untuk memberikan pendidikan berkualitas dan didukung oleh tenaga pengajar yang profesional dan berpengalaman.
+                            </p>
+                            <p>
+                                Fasilitas lainnya yang tersedia mencakup ruang kelas yang nyaman, perpustakaan yang representatif, dan lapangan olahraga untuk mendukung kegiatan ekstrakurikuler siswa.
+                            </p>
+                            <p>
+                                Untuk informasi lebih lanjut, Anda dapat menghubungi SD Negeri 1 Otting melalui email: <a href="mailto:sdnegeri1otting@gmail.com">sdnegeri1otting@gmail.com</a>.
+                            </p>
+                            
+                            <h4 class="mt-5"><i class="bi bi-clock-history me-2"></i> Garis Waktu Tonggak Sejarah</h4>
+                            <ul class="timeline">
+                                <li class="timeline-item">
+                                    <h5 class="timeline-item-title">Awal Pendirian Sekolah</h5>
+                                    <span class="timeline-item-date">Tahun 1965</span>
+                                    <p class="timeline-item-description">Perkiraan tahun pertama kali sekolah didirikan dan mulai menyelenggarakan kegiatan belajar mengajar (SK Pendirian 31 Desember 1965).</p>
+                                </li>
+                                <li class="timeline-item">
+                                    <h5 class="timeline-item-title">Tanggal Berdiri Resmi (Dapodik)</h5>
+                                    <span class="timeline-item-date">1 Januari 1970</span>
+                                    <p class="timeline-item-description">Tanggal yang tercatat sebagai Tanggal Berdiri sekolah dalam data resmi (Dapodik).</p>
+                                </li>
+                                <li class="timeline-item">
+                                    <h5 class="timeline-item-title">Perolehan Akreditasi B</h5>
+                                    <span class="timeline-item-date">31 Oktober 2015</span>
+                                    <p class="timeline-item-description">Sekolah menerima SK Akreditasi B dengan nilai 85 dari BAN-S/M (SK No. 106/SK/BAP-SM/X/2015).</p>
+                                </li>
+                                <li class="timeline-item">
+                                    <h5 class="timeline-item-title">Implementasi Kurikulum 2013</h5>
+                                    <span class="timeline-item-date">Saat Ini</span>
+                                    <p class="timeline-item-description">Sekolah aktif menjalankan pembelajaran menggunakan program Kurikulum SD 2013.</p>
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        </main>
+    
+    <footer id="footer" class="footer position-relative light-background">
+        <div class="container py-4">
+            <div class="row align-items-center mb-4 pb-4" style="border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                <div class="col-lg-6 col-md-6">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo d-flex align-items-center">
+                            <img src="assets/img/logo-sd-otting.png" alt="Logo SD Negeri 1 Otting" class="me-2" style="height: 40px;">
+                            <span class="sitename" style="font-weight: bold;">SD Negeri 1 Otting</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 text-md-end mt-3 mt-md-0">
+                    <div class="social-links">
+                        <a href="#" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="youtube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row gy-4 pt-2">
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5>Profil Sekolah</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="identitas-sekolah.html">Identitas Sekolah</a></li>
+                        <li><a href="sejarah.html">Sejarah</a></li>
+                        <li><a href="guru-tendik.html">Direktori Guru</a></li>
+                        <li><a href="sarana-prasarana.html">Sarana Prasarana</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Informasi & Galeri</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="berita.html">Berita & Artikel</a></li>
+                        <li><a href="galeri-foto.html">Galeri Foto</a></li>
+                        <li><a href="galeri-video.html">Galeri Video</a></li>
+                        <li><a href="unduhan.html">Unduhan</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Kontak</h5>
+                    <ul class="list-unstyled contact-info">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> Sidrap, Sulawesi Selatan</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> sdnegeri1otting@gmail.com</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> (0421) 123456</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-cta">
+                        <h5>Langganan Newsletter</h5>
+                        <form action="#" method="post" class="newsletter-form mt-2">
+                            <div class="input-group">
+                                <input type="email" name="email" placeholder="Email Anda" class="form-control" required>
+                                <button type="submit" class="btn btn-primary">Go</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="footer-bottom-content">
+                            <p class="mb-0">© 2025 SD Negeri 1 Otting.</p> 
+                            <div class="footer-bottom-content">
+                                Nur Aziza S, Teknologi Informasi
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

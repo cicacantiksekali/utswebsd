@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Direktori Guru dan Tendik - SD Negeri 1 Otting</title>
+    <meta name="description" content="Daftar lengkap profil guru dan tenaga kependidikan aktif SD Negeri 1 Otting.">
+    <meta name="keywords" content="SD Negeri 1 Otting, Guru, Tendik, Direktori Guru, Profil Guru, Data Pegawai">
+
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <style>
+        /* =================================
+        /* WARNA HIJAU TUA/TEAL THEME VARIABLES */
+        /* ================================= */
+        :root {
+            --color-primary: #13665E; /* HIJAU TEAL UTAMA (Warna yang lebih cerah/jenuh) */
+            --color-hover: #16514D; /* HIJAU TUA GELAP (Warna yang lebih gelap untuk hover/aksen kuat) */
+            --color-secondary: #E0FFFF; /* CYAN MUDA (Pengganti Mint, untuk kontras latar belakang) */
+            --color-text-main: #333333; /* Abu Tua untuk Teks Utama */
+            --color-background-soft: #f8f9fa; /* Abu-abu sangat muda */
+        }
+        
+        /* --- PERUBAHAN HEADER --- */
+        .header {
+            background-color: var(--color-hover); /* Latar belakang gelap */
+            padding: 15px 0;
+        }
+        .header .logo .sitename, 
+        .header .navmenu ul a,
+        .header .header-social-links a,
+        .header .mobile-nav-toggle { 
+            color: #ffffff; /* Semua teks dan ikon di header menjadi putih */
+        }
+        .header .navmenu ul a:hover, 
+        .header .navmenu .active > a {
+            color: var(--color-secondary) !important; /* Warna kontras terang untuk hover/aktif */
+        }
+        .header .dropdown ul a {
+            color: var(--color-text-main);
+        }
+        .header .dropdown ul a:hover {
+            color: var(--color-primary) !important;
+            background-color: var(--color-background-soft);
+        }
+
+        /* =================================
+        /* PERBAIKAN & ATURAN FOOTER */
+        /* ================================= */
+        .footer {
+            background-color: var(--color-hover);
+            color: #ffffff !important; 
+        }
+
+        .footer .footer-brand .sitename {
+            color: #ffffff !important;
+        }
+
+        .footer h5 {
+            color: #ffffff !important; 
+        }
+
+        .footer a {
+            color: #ffffff !important; 
+            transition: 0.3s;
+        }
+        
+        .footer a:hover { /* Memastikan hover menggunakan warna primary */
+            color: var(--color-primary) !important; 
+        }
+
+        .footer .contact-info i {
+            color: #ffffff !important;
+        }
+        
+        .footer .social-links a {
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+        .footer .social-links a:hover {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+        }
+        
+        .footer-bottom {
+            background-color: var(--color-hover);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ffffff !important; 
+        }
+        .footer-bottom p {
+            color: #ffffff !important;
+        }
+        .footer-bottom .credits a {
+             color: #ffffff !important;
+        }
+         .heading-title {
+            color: #ffffff !important;
+         }
+        /* Tombol CTA di Footer */
+        .footer-cta .btn-primary { 
+            background: var(--color-primary);
+            border-color: var(--color-primary);
+            transition: 0.3s;
+            color: #ffffff;
+        }
+        .footer-cta .btn-primary:hover { 
+            background: var(--color-hover);
+            border-color: var(--color-hover);
+            filter: brightness(1.2);
+        }
+        
+        /* =================================
+        /* CUSTOM CSS UNTUK GURU & TENDIK (TIDAK DIUBAH) */
+        /* ================================= */
+
+        /* Gaya untuk Input Pencarian & Dropdown */
+        .input-group-text.search-icon {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            color: white;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 0.25rem rgba(19, 102, 94, 0.25);
+        }
+        
+        /* Page Title & Breadcrumbs */
+        .page-title .heading {
+            background-color: var(--color-primary);
+            color: #ffffff;
+        }
+
+        .breadcrumbs li.current {
+            color: var(--color-primary);
+        }
+
+        /* Card Guru/Tendik */
+        .staff-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            height: 100%;
+        }
+
+        .staff-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .staff-photo {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .staff-info {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .staff-info h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 5px;
+        }
+
+        .staff-info .btn-detail {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            color: white;
+            padding: 5px 15px;
+            font-size: 0.9rem;
+            transition: background-color 0.3s;
+        }
+
+        .staff-info .btn-detail:hover {
+            background-color: var(--color-hover);
+            border-color: var(--color-hover);
+        }
+
+        /* Badge Status (PNS, GTT, dll) */
+        .staff-status-badge {
+            display: inline-block;
+            background-color: var(--color-secondary);
+            color: var(--color-primary);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+    </style>
+
+</head>
+
+<body class="about-page">
+
+    <header id="header" class="header d-flex align-items-center position-relative">
+        <div class="container position-relative d-flex align-items-center justify-content-between">
+
+            <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+                <h1 class="sitename">SD Negeri 1 Otting</h1> 
+            </a>
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown"><a href="#"><span>Profil</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="identitas-sekolah.html">Identitas Sekolah</a></li>
+                            <li><a href="sejarah.html">Sejarah</a></li>
+                            <li><a href="akreditasi-sekolah.html">Akreditasi Sekolah</a></li>
+                            <li><a href="sarana-prasarana.html">Sarana Prasarana</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="berita.html">Berita</a></li>
+
+                    <li class="dropdown"><a href="#"><span>Direktori</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="peserta-didik.html">Peserta Didik</a></li>
+                            <li><a href="guru-tendik.html" class="active">Guru dan Tendik</a></li>
+                            <li><a href="pd-non-aktif.html">PD Non Aktif</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown"><a href="#"><span>Galeri</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="galeri-foto.html">Foto</a></li>
+                            <li><a href="galeri-video.html">Video</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="hubungi-kami.html">Hubungi Kami</a></li>
+
+                </ul>
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+
+            <div class="header-social-links">
+                <a href="#" class="twitter" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="main">
+
+        <div class="page-title">
+            <div class="heading">
+                <div class="container">
+                    <div class="row d-flex justify-content-center text-center">
+                        <div class="col-lg-8">
+                            <h1 class="heading-title">Direktori Guru dan Tenaga Kependidikan</h1>
+                            <p class="mb-0">
+                                Kenali lebih dekat para pendidik dan staf yang berdedikasi di SD Negeri 1 Otting.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <nav class="breadcrumbs">
+                <div class="container">
+                    <ol>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="#">Direktori</a></li>
+                        <li class="current">Guru dan Tendik</li>
+                    </ol>
+                </div>
+            </nav>
+        </div>
+
+        <section id="staff-directory" class="team section">
+            <div class="container directory-container" data-aos="fade-up" data-aos-delay="100">
+
+                <div id="search-filter-area" class="mb-5 p-3 rounded" style="background-color: var(--color-background-soft);">
+                    <div class="row g-3 align-items-end">
+                        
+                        <div class="col-lg-5 col-md-12">
+                            <label for="staff-search-input" class="form-label fw-bold">Pencarian Cepat</label>
+                            <div class="input-group">
+                                <span class="input-group-text search-icon" id="search-addon"><i class="bi bi-search"></i></span>
+                                <input type="text" id="staff-search-input" class="form-control" placeholder="Cari nama, jabatan, atau status pegawai..." aria-label="Search Staff" aria-describedby="search-addon">
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <label for="filter-jabatan" class="form-label fw-bold">Filter Jabatan</label>
+                            <select id="filter-jabatan" class="form-select" onchange="filterStaff()">
+                                <option value="Semua">Semua Jabatan</option>
+                                <option value="Kepala Sekolah">Kepala Sekolah</option>
+                                <option value="Guru Kelas">Guru Kelas</option>
+                                <option value="Guru Mapel">Guru Mata Pelajaran</option>
+                                <option value="Staf TU">Staf Tata Usaha</option>
+                                <option value="Tenaga Kebersihan">Tenaga Kebersihan</option>
+                            </select>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <label for="filter-status" class="form-label fw-bold">Filter Status</label>
+                            <select id="filter-status" class="form-select" onchange="filterStaff()">
+                                <option value="Semua">Semua Status Kepeg.</option>
+                                <option value="PNS">PNS</option>
+                                <option value="GTT">GTT (Guru Tidak Tetap)</option>
+                                <option value="PTT">PTT (Pegawai Tidak Tetap)</option>
+                                <option option="Sukwan">Sukarelawan (Sukwan)</option>
+                            </select>
+                        </div>
+
+                        <div class="col-lg-1 col-md-12 text-md-end text-lg-start">
+                            <button class="btn btn-sm" style="background-color: var(--color-primary); color: white;" onclick="resetFilters()" aria-label="Reset Filter">
+                                <i class="bi bi-arrow-counterclockwise"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="row gy-4" id="staff-list-container">
+                    </div>
+
+                <div id="no-results-message" class="text-center mt-5" style="display: none;">
+                    <h4 class="text-muted mb-3"><i class="bi bi-info-circle me-2"></i> Data Pegawai Tidak Ditemukan</h4>
+                    <p class="text-muted">Tidak ada data pegawai yang cocok dengan kriteria pencarian dan filter Anda. Coba kata kunci atau filter yang berbeda.</p>
+                </div>
+
+
+            </div>
+        </section>
+
+        <div class="modal fade" id="staffDetailModal" tabindex="-1" aria-labelledby="staffDetailModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="staffDetailModalLabel">Profil Lengkap Pegawai</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <div class="row">
+                            <div class="col-md-4 text-center mb-3 mb-md-0">
+                                <img id="modalStaffPhoto" src="assets/img/placeholder.jpg" alt="Foto Pegawai" class="img-fluid rounded-circle" style="width: 120px; height: 120px; object-fit: cover; border: 3px solid #eee;">
+                            </div>
+                            <div class="col-md-8">
+                                <h4 id="modalStaffName" class="mb-1">Nama Pegawai</h4>
+                                <p id="modalStaffJabatan" class="text-muted mb-3">Jabatan</p>
+
+                                <ul class="list-unstyled staff-data-list">
+                                    <li><strong>Status:</strong> <span id="modalStaffStatus"></span></li>
+                                    <li><strong>Status Kepegawaian:</strong> <span id="modalStaffStatusKepeg"></span></li>
+                                    <li><strong>NIP/NUPTK/NIK:</strong> <span id="modalStaffNip"></span></li>
+                                    <li><strong>Jenis Kelamin:</strong> <span id="modalStaffJenkel"></span></li>
+                                    <li><strong>Bidang/Mapel:</strong> <span id="modalStaffMapel"></span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </main>
+
+    <footer id="footer" class="footer position-relative light-background">
+        <div class="container py-4">
+            <div class="row align-items-center mb-4 pb-4" style="border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                <div class="col-lg-6 col-md-6">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo d-flex align-items-center">
+                            <img src="assets/img/logo-sd-otting.png" alt="Logo SD Negeri 1 Otting" class="me-2" style="height: 40px;">
+                            <span class="sitename" style="font-weight: bold;">SD Negeri 1 Otting</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 text-md-end mt-3 mt-md-0">
+                    <div class="social-links">
+                        <a href="#" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="youtube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row gy-4 pt-2">
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5>Profil Sekolah</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="identitas-sekolah.html">Identitas Sekolah</a></li>
+                        <li><a href="sejarah.html">Sejarah</a></li>
+                        <li><a href="guru-tendik.html">Direktori Guru</a></li>
+                        <li><a href="sarana-prasarana.html">Sarana Prasarana</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Informasi & Galeri</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="berita.html">Berita & Artikel</a></li>
+                        <li><a href="galeri-foto.html">Galeri Foto</a></li>
+                        <li><a href="galeri-video.html">Galeri Video</a></li>
+                        <li><a href="unduhan.html">Unduhan</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5>Kontak</h5>
+                    <ul class="list-unstyled contact-info">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> Sidrap, Sulawesi Selatan</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> sdnegeri1otting@gmail.com</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> (0421) 123456</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-cta">
+                        <h5>Langganan Newsletter</h5>
+                        <form action="#" method="post" class="newsletter-form mt-2">
+                            <div class="input-group">
+                                <input type="email" name="email" placeholder="Email Anda" class="form-control" required>
+                                <button type="submit" class="btn btn-primary">Go</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="footer-bottom-content">
+                            <p class="mb-0">© 2025 SD Negeri 1 Otting.</p> 
+                            <div class="footer-bottom-content">
+                                Nur Aziza S, Teknologi Informasi
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        // Data dummy LENGKAP untuk detail pegawai
+        const staffData = [
+            // Kepala Sekolah
+            { nip: '196504201985031001', nama: 'Bapak Rahmat, M.Pd', jabatan: 'Kepala Sekolah', status_kepeg: 'PNS', status: 'Aktif', jenkel: 'Laki-Laki', mapel: 'Pendidikan Dasar', foto: 'staff/staff-1.jpg' },
+
+            // Guru Kelas PNS
+            { nip: '197001011990031002', nama: 'Bapak Subhan, S.Pd', jabatan: 'Guru Kelas', status_kepeg: 'PNS', status: 'Aktif', jenkel: 'Laki-Laki', mapel: 'Guru Kelas V', foto: 'staff/staff-2.jpg' },
+            { nip: '198003032007011003', nama: 'Bapak Ahmad, M.Pd', jabatan: 'Guru Kelas', status_kepeg: 'PNS', status: 'Aktif', jenkel: 'Laki-Laki', mapel: 'Guru Kelas I', foto: 'staff/staff-3.jpg' },
+            { nip: '197808102005012004', nama: 'Ibu Siti Khadijah, S.Pd', jabatan: 'Guru Kelas', status_kepeg: 'PNS', status: 'Aktif', jenkel: 'Perempuan', mapel: 'Guru Kelas IV', foto: 'staff/staff-4.jpg' },
+
+            // Guru Mapel PNS
+            { nip: '197505202005012005', nama: 'Ibu Fatimah, S.Pd.I', jabatan: 'Guru Mapel', status_kepeg: 'PNS', status: 'Aktif', jenkel: 'Perempuan', mapel: 'Pendidikan Agama Islam', foto: 'staff/staff-5.jpg' },
+            { nip: '198511222010011006', nama: 'Bapak Budi Santoso, S.Pd', jabatan: 'Guru Mapel', status_kepeg: 'PNS', status: 'Aktif', jenkel: 'Laki-Laki', mapel: 'Pendidikan Jasmani', foto: 'staff/staff-6.jpg' },
+
+            // Guru GTT
+            { nip: '351212345678', nama: 'Ibu Melati, S.Pd', jabatan: 'Guru Kelas', status_kepeg: 'GTT', status: 'Aktif', jenkel: 'Perempuan', mapel: 'Guru Kelas VI', foto: 'staff/staff-7.jpg' },
+            { nip: '351287654321', nama: 'Bapak Joko Susilo, S.Pd', jabatan: 'Guru Kelas', status_kepeg: 'GTT', status: 'Aktif', jenkel: 'Laki-Laki', mapel: 'Guru Kelas II', foto: 'staff/staff-8.jpg' },
+            { nip: '351299887766', nama: 'Ibu Nina Kartika, S.Pd', jabatan: 'Guru Kelas', status_kepeg: 'GTT', status: 'Aktif', jenkel: 'Perempuan', mapel: 'Guru Kelas III', foto: 'staff/staff-9.jpg' },
+
+            // Staf PTT
+            { nip: '201809152020101007', nama: 'Ibu Larasati, A.Md', jabatan: 'Staf TU', status_kepeg: 'PTT', status: 'Aktif', jenkel: 'Perempuan', mapel: 'Administrasi Sekolah', foto: 'staff/staff-10.jpg' },
+            { nip: '202005012022011008', nama: 'Bapak Deni Kurniawan', jabatan: 'Staf TU', status_kepeg: 'PTT', status: 'Aktif', jenkel: 'Laki-Laki', mapel: 'Operator Sekolah (Dapodik)', foto: 'staff/staff-11.jpg' },
+
+            // Tenaga Kebersihan Sukwan
+            { nip: 'SKW20230101', nama: 'Bapak Parman', jabatan: 'Tenaga Kebersihan', status_kepeg: 'Sukwan', status: 'Aktif', jenkel: 'Laki-Laki', mapel: 'Kebersihan dan Lingkungan', foto: 'staff/staff-12.jpg' },
+        ];
+
+        // Fungsi untuk menampilkan detail di Modal
+        function showStaffDetail(nip) {
+            const staff = staffData.find(s => s.nip === nip);
+            if (!staff) return;
+
+            // Tentukan status badge
+            let statusBadgeClass = 'bg-primary';
+            if (staff.status === 'Non-Aktif') statusBadgeClass = 'bg-secondary';
+
+            const statusBadge = `<span class="badge ${statusBadgeClass}">${staff.status}</span>`;
+
+            // Isi elemen-elemen Modal
+            document.getElementById('modalStaffName').textContent = staff.nama;
+            document.getElementById('modalStaffJabatan').textContent = staff.mapel || staff.jabatan; // Tampilkan Mapel jika ada, jika tidak, Jabatan
+            document.getElementById('modalStaffPhoto').src = `assets/img/${staff.foto}`;
+            document.getElementById('modalStaffNip').textContent = staff.nip;
+            document.getElementById('modalStaffStatusKepeg').textContent = staff.status_kepeg;
+            document.getElementById('modalStaffStatus').innerHTML = statusBadge;
+            document.getElementById('modalStaffJenkel').textContent = staff.jenkel;
+            document.getElementById('modalStaffMapel').textContent = staff.mapel || '-';
+        }
+
+        // Fungsi untuk membuat HTML Card Pegawai
+        function createStaffCard(staff) {
+            const statusLabel = staff.jabatan === 'Guru Kelas' || staff.jabatan === 'Guru Mapel' ? 'Guru' : 'Tendik';
+            const badgeText = `${staff.status_kepeg} / ${statusLabel}`;
+            
+            return `
+                <div class="col-lg-3 col-md-6 staff-card-item" data-nip="${staff.nip}" data-jabatan="${staff.jabatan}" data-status="${staff.status_kepeg}">
+                    <div class="staff-card">
+                        <img src="assets/img/${staff.foto}" class="staff-photo" alt="Foto ${staff.nama}">
+                        <div class="staff-info">
+                            <span class="staff-status-badge">${badgeText}</span>
+                            <h4>${staff.nama}</h4>
+                            <p>${staff.mapel || staff.jabatan}</p>
+                            <button type="button" class="btn btn-detail" data-bs-toggle="modal" data-bs-target="#staffDetailModal" onclick="showStaffDetail('${staff.nip}')">
+                                Lihat Detail
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Fungsi Filter Utama (Gabungan Pencarian Teks + Dropdown)
+        function filterStaff() {
+            const container = document.getElementById('staff-list-container');
+            const searchInput = document.getElementById('staff-search-input').value.toLowerCase().trim();
+            const filterJabatan = document.getElementById('filter-jabatan').value;
+            const filterStatus = document.getElementById('filter-status').value;
+            const noResultsMessage = document.getElementById('no-results-message');
+
+            let filteredHTML = '';
+            let count = 0;
+
+            staffData.forEach(staff => {
+                const name = staff.nama.toLowerCase();
+                const jabatan = staff.jabatan;
+                const statusKepeg = staff.status_kepeg;
+                const mapel = staff.mapel ? staff.mapel.toLowerCase() : '';
+
+                // 1. Filter Teks: Mencari di nama, jabatan, status kepegawaian, atau mapel
+                const textMatch = name.includes(searchInput) || 
+                                    jabatan.toLowerCase().includes(searchInput) || 
+                                    statusKepeg.toLowerCase().includes(searchInput) ||
+                                    mapel.includes(searchInput);
+
+                // 2. Filter Dropdown Jabatan
+                const jabatanMatch = filterJabatan === 'Semua' || jabatan === filterJabatan;
+
+                // 3. Filter Dropdown Status Kepegawaian
+                const statusMatch = filterStatus === 'Semua' || statusKepeg === filterStatus;
+
+                // Tampilkan jika semua kriteria cocok
+                if (textMatch && jabatanMatch && statusMatch) {
+                    filteredHTML += createStaffCard(staff);
+                    count++;
+                }
+            });
+
+            container.innerHTML = filteredHTML;
+            
+            // Tampilkan pesan jika tidak ada hasil
+            if (count === 0) {
+                noResultsMessage.style.display = 'block';
+            } else {
+                noResultsMessage.style.display = 'none';
+            }
+        }
+        
+        // Fungsi Reset Filter
+        function resetFilters() {
+            document.getElementById('staff-search-input').value = '';
+            document.getElementById('filter-jabatan').value = 'Semua';
+            document.getElementById('filter-status').value = 'Semua';
+            filterStaff(); // Panggil fungsi filter untuk menampilkan semua data
+        }
+
+
+        // Inisialisasi: Panggil fungsi filter saat dokumen dimuat (untuk menampilkan semua data awal)
+        document.addEventListener('DOMContentLoaded', function() {
+            // Pasang event listener untuk pencarian teks
+            document.getElementById('staff-search-input').addEventListener('keyup', filterStaff);
+            
+            // Tampilkan semua data saat pertama kali dimuat
+            filterStaff(); 
+        });
+    </script>
+
+</body>
+
+</html>
